@@ -1,0 +1,369 @@
+=========================================================
+  HOME-BASED CAKE BUSINESS MODEL — VIGO, GALICIA
+  "Obrador a Domicilio"
+=========================================================
+
+1. EXECUTIVE SUMMARY
+====================
+
+Business: Home-based artisan cake bakery ("obrador a domicilio")
+Location: Vigo, Galicia, Spain (~296,000 inhabitants, largest city in Galicia)
+Concept: Specialty homemade cakes, cupcakes, and Galician pastry delivered
+         or picked up — marketed via Instagram and WhatsApp orders
+Differentiator: Galician-rooted recipes with modern, Instagram-worthy
+                 presentation, targeting the family celebration and
+                 gifting market that large pastelerías underserve.
+
+Target revenue: €35,000–55,000/year at 60–90 orders/month at avg.
+                €50–65 per order.
+
+=========================================================
+
+2. MARKET ANALYSIS
+==================
+
+Vigo Demographics (2025 data):
+  - Population: 295,735
+  - Age 30-49: 78,848 (prime celebration-gifting demographic)
+  - Age 20-49: 107,233 (young families, professionals)
+  - Unemployment: 8.3% (1.6pp below national average — relatively strong)
+  - Average monthly salary: ~€2,107
+  - GDP per capita: €30,191 (~7.5% below Spanish average)
+  - Retail sales growth: +2.7% in 2025, accelerating to +5.6% YoY
+
+Galicia Macroeconomic Picture:
+  - Population: 2.73M (2025), aging (27.2% >65)
+  - GDP growth: 2.7% (2025), forecast 2.3% (2026)
+  - Consumer spending gaining momentum
+  - Strong food manufacturing culture (13.9% of Galicia's exports)
+
+Market Gaps Identified:
+  1. Large pastelerías (Semola, Ramos, 1001 Cupcakes) focus on mass
+     production and in-store sales. Their online presence is basic.
+  2. Home bakers exist but lack a cohesive brand identity rooted
+     in Galician culinary tradition.
+  3. No strong Instagram-native home cake business targeting young
+     professionals and young families in Vigo.
+  4. Delivery is mostly through Just Eat aggregators (15-30% commission).
+     Direct ordering via WhatsApp/Instagram is under-served.
+
+=========================================================
+
+3. COMPETITOR LANDSCAPE
+========================
+
+Tier 1 — Established Pastelerías (physical shops):
+  - Semola (3 stores): Artisan bread + pastry, modern branding
+  - Confitería Ramos: Wide range, catering + sweets
+  - 1001 Cupcakes Vigo: Cupcake specialist, strong review ratings
+  - Pastelería Galicia: Centuries-old brand, famous for polvorones
+  Strengths: Established, physical presence, trust
+  Weaknesses: Mass production feel, limited personalization,
+              higher prices due to overhead
+
+Tier 2 — Instagram/Home Bakers:
+  - Various small accounts on Instagram serving Vigo/Galicia area
+  - Offer custom cakes, but fragmented brand identity
+  - Usually one-person operations, limited capacity
+
+Tier 3 — Delivery Platforms:
+  - Just Eat, Glovo: Carry some pastry shops but at 15-30% commission
+  - Not a direct competitor but an alternative channel customers use
+
+Opportunity: Position between Tier 1 and Tier 2 — offer the quality
+and personalization of a boutique bakery with the price point of a
+home operation, plus a strong social media presence.
+
+=========================================================
+
+4. VALUE PROPOSITION
+====================
+
+Core Offer:
+  "Tartas artesanas con alma gallega — hechas en casa, con corazón"
+
+Key Differentiators:
+  1. Galician-rooted recipes: Tarta de Santiago (with local almond
+     variations), biscocho gallego (Ribeira Sacra style), empanada
+     dulce flavors, treito, tarta de chocolate con viño
+  2. Customization: Personalized designs for birthdays, baby showers,
+     christenings, weddings, corporate events — via WhatsApp
+  3. Premium ingredients: Local Galician products (ouro negro olive
+     oil in cakes, local honey from O Barco de Vigo, almonds from
+     Santiago region)
+  4. Direct ordering: WhatsApp + Instagram DM, no middleman
+  5. Eco-friendly packaging: Reusable or compostable containers
+  6. Flexible delivery/pickup: Self-drop in designated Vigo zones
+     or small delivery fee within Vigo metropolitan area
+
+=========================================================
+
+5. PRODUCT RANGE & PRICING
+===========================
+
+Category                     | Price Range  | Notes
+-----------------------------|-------------|-----------------------------------
+Birthday cake (10-12")       | €28-40      | Sponge + filling + decoration
+Cupcakes (box of 6)          | €12-18      | Custom flavors
+Custom celebration cake      | €35-75      | Weddings, christenings, quinces
+Specialty Galician cake      | €22-35      | Tarta de Santiago, treito, biscocho
+Cupcake tower (2-3 tiers)   | €45-80      | Events, baby showers
+Mini cakes (pack of 4)       | €16-22      | Gifts, small gatherings
+Custom cookies (box of 12)   | €10-15      | Personalized with icing
+Birthday "kit" (cake +       | €45-65      | Candles, card, decoration
+ candles + card)
+
+Pricing Rationale:
+  - 15-30% below equivalent offerings at Semola/Ramos
+  - Premium for custom/decorated items (time-intensive)
+  - Average order value target: €50-65
+
+=========================================================
+
+6. OPERATIONS PLAN
+==================
+
+A. Legal & Regulatory Requirements (Spain)
+
+  1. Autonomo (Self-Employed) Registration
+     - Register as "autónomo" with the Seguridad Social
+     - Monthly fee: ~€80-113 (first year reduced rate: ~€65-80)
+     - Activity code: 10.71.1 (baking) or 10.80.9 (specialty pastries)
+
+  2. Sanitary Registration (REM)
+     - "Registro Sanitario de Establecimientos Menores" (REM)
+     - Required by Real Decreto 1021/2022 for direct-to-consumer food
+     - Requires: kitchen layout plan, potable water account,
+       food handler certificate (certificado de manipulador de alimentos)
+     - HACCP-based food safety plan (APPCC)
+
+  3. Food Handler Certificate
+     - "Certificado de Manipulador de Alimentos" — ~€30-60,
+       available online (3-7 days to complete)
+     - Mandatory for all food business operators
+
+  4. Local Authorization
+     - Declare to Ayuntamiento de Vigo (licencia de actividad)
+     - Some municipalities accept home kitchens for low-risk products
+     - Cakes/baked goods are generally low-risk (stable at room temp)
+
+  5. Product Labeling
+     - Must comply with EU Regulation 1169/2011
+     - Labels on packaging: ingredients, allergens, net weight,
+       "best before" date, business name/address, storage instructions
+
+  6. Insurance
+     - Civil liability insurance for food business (€30-60/year)
+     - Recommended but not always mandatory for home-based
+
+B. Kitchen Setup (Home-based)
+
+  Estimated initial investment: €800-2,000
+
+  Essential equipment:
+    - Professional-grade oven (if home oven insufficient): €400-800
+    - Stand mixer (e.g., KitchenAid): €300-500
+    - Food processor: €80-150
+    - Baking trays, tins, molds (various sizes): €150-300
+    - Refrigerator space (dedicated for product): use existing
+    - Packaging supplies (boxes, bags, labels): €200-400
+    - HACCP documentation kit: €50-100
+
+C. Production Capacity
+
+  - Realistic capacity: 10-20 cakes/week (solo operator)
+  - Scaling: hire 1-2 part-time helpers as orders grow
+  - Peak seasons: Christmas, Carnival (Carnaval en Vigo),
+    Easter/Semana Santa, Mother's Day, Valentine's Day,
+    school events (September, May)
+
+=========================================================
+
+7. MARKETING & SALES STRATEGY
+==============================
+
+A. Primary Channels:
+
+  1. Instagram (MAIN CHANNEL)
+     - Professional account @ [brandname]_vigo
+     - Post 3-5x/week: finished products, behind-the-scenes,
+       customer testimonials, Galician recipe stories
+     - Stories: daily order updates, countdowns, polls
+     - Reels: cake decorating timelapses, Galician dessert features
+     - Invest in basic photography setup (lightbox, backdrop)
+
+  2. WhatsApp Business
+     - Primary ordering channel
+     - Catalog feature for menu with prices
+     - Auto-reply for off-hours
+     - Broadcast lists for promotions (opt-in only)
+
+  3. Google My Business
+     - Free listing for local search visibility
+     - Even without a storefront, "service area business"
+       can be listed for Vigo
+
+  4. Local Facebook Groups
+     - Vigo mom groups, neighborhood groups (Barbate, Navia,
+       Teis, Bouzas, Gran Vía, etc.)
+     - Organic sharing of finished products
+     - Word-of-mouth from satisfied customers
+
+  5. Partnerships
+     - Local florists, event planners, photo studios
+     - Offer affiliate commission (10%) for referrals
+     - Corporate orders: local businesses for meetings/events
+
+B. Content Strategy:
+
+  - "Sabores de Galicia" series: Feature traditional recipes
+    with modern twist (e.g., Tarta de Santiago with olive oil)
+  - Customer spotlights: Photos of customers with their cakes
+  - Behind-the-scenes: Kitchen prep, ingredient sourcing
+  - Galician culture: Tie products to local festivals, traditions
+  - User-generated content: Encourage customers to post with
+    a branded hashtag (e.g., #TartasConAlma)
+
+C. Pricing Strategy:
+
+  - Launch promotions: 10% off first order (Instagram follower)
+  - Bundle deals: Cake + cupcakes combo (€55 instead of €60)
+  - Subscription: Monthly coffee cake subscription for offices
+  - Seasonal specials: Christmas turrón cake, Carnival masks cake,
+    São João cake (June 23, big in Galicia)
+
+=========================================================
+
+8. FINANCIAL PROJECTIONS
+========================
+
+A. Startup Costs (one-time):
+
+  Item                              | Cost (€)
+  ----------------------------------|----------
+  Kitchen equipment                 |   800-1500
+  Initial ingredients                 |    100-200
+  Packaging (initial stock)          |    150-300
+  Branding (logo, labels, business    |    100-300
+   cards, Instagram setup)
+  Legal/registration fees            |    100-200
+  Insurance (first year)             |     50-100
+  ----------------------------------|----------
+  TOTAL STARTUP                     |  1300-2600
+
+B. Monthly Operating Costs:
+
+  Item                              | Cost (€)
+  ----------------------------------|----------
+  Autónomo cuota mensual             |     80-113
+  Ingredients (per order volume)     |   400-600
+  Packaging (per order volume)       |   100-200
+  Marketing (Instagram ads, etc.)    |    50-150
+  Utilities (incremental)            |    30-80
+  Phone/data (WhatsApp Business)     |     20-40
+  ----------------------------------|----------
+  TOTAL MONTHLY                     |   680-1183
+
+C. Revenue Projections (Year 1):
+
+  Month   | Orders | Avg/Order | Revenue   | Cost  | Margin
+  ------- | ------ | --------- | --------- | ----- | ------
+  1-3     | 15/mo  | €45       | €675/mo   | €750  | (-)
+  4-6     | 30/mo  | €48       | €1,440/mo | €850  | €590
+  7-9     | 50/mo  | €52       | €2,600/mo | €950  | €1,650
+  10-12   | 70/mo  | €55       | €3,850/mo | €1,100| €2,750
+
+  Year 1 total: ~€33,420 revenue | ~€10,100 cost | ~€23,320 gross margin
+  (Excluding autónomo fees: ~€1,200/year)
+
+  Year 2 (with brand recognition): ~€50,000-65,000 revenue
+
+D. Break-even Analysis:
+
+  - Break-even: ~22 orders/month at €50 average
+  - Typically achieved by month 4-5 based on ramp-up
+
+=========================================================
+
+9. RISKS & MITIGATION
+======================
+
+Risk                          | Mitigation
+-----------------------------|------------------------------------------------
+Seasonal demand fluctuations  | Diversify: cupcakes daily, large cakes for events.
+                              | Christmas/pre-order model to secure advance revenue.
+Regulatory changes            | Stay updated on DOG (Boletín de Galicia), BOE.
+                              | Join GAVE (Galician agribusiness association) for
+                              | regulatory updates.
+Competition from large        | Emphasize personalization, local connection, and
+pastelerías                   | artisan quality that chains can't match.
+Supply chain disruptions      | Build relationships with multiple suppliers.
+                              | Use seasonal/local ingredients when possible.
+Instagram algorithm changes   | Diversify: WhatsApp orders, Google My Business,
+                              | email list, local partnerships.
+Food safety incident          | Strict HACCP compliance, insurance, proper labeling.
+
+=========================================================
+
+10. SCALING STRATEGY
+=====================
+
+Phase 1 (Months 1-6): Solo operator, home kitchen, Instagram-driven,
+                       focus on building reputation and customer base.
+
+Phase 2 (Months 7-18): Hire 1 part-time helper, expand product range
+                       (corporate boxes, monthly subscriptions),
+                       consider shared kitchen space if home kitchen
+                       becomes insufficient.
+
+Phase 3 (Months 18-36): Consider a small storefront or stall at
+                        Vigo's Mercado de Verónica or Mercado de
+                        Barbate for pickup/delivery point.
+                        Build wholesale relationships with local
+                        coffee shops, florists, and event venues.
+
+Phase 4 (Year 3+): Explore franchising model or opening a second
+                   location in another Galician city (Pontevedra,
+                   Santiago, A Coruña) or expand delivery radius
+                   to cover the entire Rías Bajas area.
+
+=========================================================
+
+11. KEY SUCCESS FACTORS
+========================
+
+1. Consistent Instagram content (quality photos, regular posting)
+2. Word-of-mouth from satisfied customers (Galicians trust personal
+   recommendations over advertising)
+3. Unique Galician identity (stand out from generic cake shops)
+4. Reliable delivery/pickup system within Vigo
+5. Responsive customer service via WhatsApp
+6. Seasonal calendar management (pre-order for peak dates)
+7. Quality consistency (every cake must match the Instagram image)
+
+=========================================================
+
+12. SOURCES
+============
+
+Demographics:
+  - citypopulation.de: Vigo population 295,735 (register 2025)
+  - citypopulation.de: Age structure, citizenship breakdown (2025)
+  - CaixaBank Research: Galicia GDP €81.84B, GDP per capita €30,191,
+    unemployment 8.3%, retail +2.7% (2025-2026)
+  - wage.is: Average salary Galicia ~€2,107/month (2026 data)
+
+Regulatory:
+  - Real Decreto 1021/2022 (BOE-A-2022-21681): Food hygiene for
+    small-scale direct-to-consumer operations
+  - manipulador-de-alimentos.com: Requirements for home food business
+    in Spain (2026)
+  - DOG 13/2024: Ley 1/2024 de calidad alimentaria de Galicia
+
+Market:
+  - Instagram accounts of Vigo home bakers and pastelerías
+  - Just Eat Vigo: Repostería category active
+  - galiciatravels.com: 9 Typical Galician Desserts
+  - Wikipedia: Tarta de Santiago origin and recipe
+
+=========================================================
